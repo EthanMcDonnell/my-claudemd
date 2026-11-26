@@ -12,3 +12,10 @@
 
 - When handing over a document or file to look at, `open` it as well so it appears on screen — don't just give the path.
 - I can't open claude.ai links (artifacts, docs). Give me a local file instead.
+
+## Writing Code
+
+- No code comments. Put the why in the commit message.
+- If code looks wrong but is deliberate, protect it with a test that fails without it, not a comment.
+- Never justify a shortcut. Fix the root cause, or stop and ask.
+- If I correct the same mistake twice, propose a lint rule, type, or test that catches it, rather than another line in this file.
