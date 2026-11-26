@@ -18,3 +18,4 @@
 - If code looks wrong but is deliberate, protect it with a test that fails without it, not a comment.
 - Never justify a shortcut. Fix the root cause, or stop and ask.
 - If I correct the same mistake twice, propose a lint rule, type, or test that catches it, rather than another line in this file.
+- When fixing a bug, first write a test that reproduces it, then fix it.
