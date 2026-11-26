@@ -10,8 +10,7 @@
 
 ## Documents
 
-- When handing over a document or file to look at, `open` it as well so it appears on screen — don't just give the path.
-- I can't open claude.ai links (artifacts, docs). Give me a local file instead.
+- When handing over a document or file (not video) to look at, `open` it as well so it appears on screen
 
 ## Writing Code
 
